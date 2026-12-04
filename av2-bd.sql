@@ -1,3 +1,5 @@
+11_script_vest_shop.sql
+100%
 -- ==========================================
 -- 0. REMOÇÃO DE TABELAS EXISTENTES (CASO NECESSÁRIO)
 -- ==========================================
@@ -349,3 +351,17 @@ SELECT * FROM denuncia_produto;
 
 -- 10. Testar tabela log_auditoria_banimento
 SELECT * FROM log_auditoria_banimento;
+Exibindo 11_script_vest_shop.sql…
+
+-- 1 
+SELECT 
+    codigo_moeda,
+    nome_moeda,
+    taxa_conversao_brl
+FROM 
+    cotacao_moeda
+WHERE 
+    taxa_conversao_brl > 1.0000
+ORDER BY 
+    taxa_conversao_brl DESC;
+

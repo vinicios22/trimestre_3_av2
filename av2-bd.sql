@@ -362,3 +362,14 @@ FROM cotacao_moeda
 WHERE taxa_conversao_brl > 1.0000
 ORDER BY taxa_conversao_brl DESC;
 
+SELECT 
+    p.nome AS nome_produto, 
+    p.marca, 
+    p.preco_base_brl, 
+    u.nome AS nome_anunciante
+FROM produto p
+INNER JOIN usuario u ON p.fk_usuario = u.id_usuario
+WHERE p.status = 'ATIVO' 
+  AND p.preco_base_brl < 200.00
+ORDER BY p.preco_base_brl ASC;
+

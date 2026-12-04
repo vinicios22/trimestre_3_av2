@@ -355,13 +355,10 @@ Exibindo 11_script_vest_shop.sql…
 
 -- 1 
 SELECT 
-    codigo_moeda,
-    nome_moeda,
+    codigo_moeda, 
+    nome_moeda, 
     taxa_conversao_brl
-FROM 
-    cotacao_moeda
-WHERE 
-    taxa_conversao_brl > 1.0000
-ORDER BY 
-    taxa_conversao_brl DESC;
+FROM cotacao_moeda
+WHERE taxa_conversao_brl > 1.0000
+ORDER BY taxa_conversao_brl DESC;
 
